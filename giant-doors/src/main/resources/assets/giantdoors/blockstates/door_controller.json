@@ -1,0 +1,4 @@
+{ "variants": {
+  "lit=false": { "model": "giantdoors:block/door_controller" },
+  "lit=true": { "model": "giantdoors:block/door_controller_lit" }
+} }
